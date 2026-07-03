@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Origin Works - 커피원두는 오리진 웍스가 원조 입니다</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,400;600;700&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1b1c1c",
+                        "primary-fixed": "#ffdad4",
+                        "on-secondary-fixed": "#351000",
+                        "secondary-fixed": "#ffdbcd",
+                        "on-primary-container": "#ae8d87",
+                        "on-primary": "#ffffff",
+                        "secondary": "#a23f00",
+                        "tertiary-container": "#2c2e1e",
+                        "on-tertiary-container": "#959680",
+                        "secondary-fixed-dim": "#ffb595",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#e3beb8",
+                        "on-secondary-fixed-variant": "#7c2e00",
+                        "on-tertiary": "#ffffff",
+                        "secondary-container": "#fc7127",
+                        "tertiary-fixed-dim": "#c8c8b0",
+                        "surface-dim": "#dcd9d9",
+                        "primary-container": "#3e2723",
+                        "on-surface-variant": "#504442",
+                        "on-secondary-container": "#5c2000",
+                        "on-error": "#ffffff",
+                        "outline": "#827472",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary": "#ffffff",
+                        "primary-fixed-dim": "#e3beb8",
+                        "tertiary-fixed": "#e4e4cc",
+                        "on-primary-fixed-variant": "#5b403c",
+                        "inverse-on-surface": "#f3f0f0",
+                        "tertiary": "#18190b",
+                        "surface-container": "#f0eded",
+                        "surface-container-low": "#f6f3f2",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e4e2e1",
+                        "primary": "#271310",
+                        "outline-variant": "#d3c3c0",
+                        "surface": "#fcf9f8",
+                        "on-tertiary-fixed-variant": "#474836",
+                        "on-background": "#1b1c1c",
+                        "on-tertiary-fixed": "#1b1d0e",
+                        "inverse-surface": "#303030",
+                        "surface-bright": "#fcf9f8",
+                        "error-container": "#ffdad6",
+                        "background": "#fcf9f8",
+                        "surface-variant": "#e4e2e1",
+                        "surface-tint": "#745853",
+                        "on-primary-fixed": "#2b1613"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "lg": "48px",
+                        "xs": "4px",
+                        "base": "8px",
+                        "sm": "12px",
+                        "xl": "80px",
+                        "gutter": "24px",
+                        "md": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-xl": ["\"Source Serif 4\""],
+                        "body-md": ["Be Vietnam Pro"],
+                        "body-lg": ["Be Vietnam Pro"],
+                        "headline-md": ["\"Source Serif 4\""],
+                        "headline-lg": ["\"Source Serif 4\""],
+                        "label-sm": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "headline-xl": ["64px", { "lineHeight": "1.1", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "body-lg": ["20px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["28px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                        "headline-lg": ["40px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "label-sm": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: theme('colors.surface'); color: theme('colors.on-surface'); }
+    </style>
+</head>
+<body class="antialiased selection:bg-secondary selection:text-on-secondary">
+<!-- TopAppBar -->
+<header class="bg-surface/80 dark:bg-primary/80 backdrop-blur-md sticky top-0 w-full z-50 shadow-sm border-b border-outline-variant/30">
+<div class="flex justify-between items-center px-gutter py-6 max-w-container-max mx-auto">
+<!-- Brand -->
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-secondary-fixed uppercase tracking-wider">
+                Origin Works.
+            </div>
+<!-- Navigation -->
+<nav class="hidden md:flex gap-lg items-center">
+<a class="font-label-sm text-label-sm text-secondary dark:text-secondary-fixed-dim font-bold border-b border-secondary pb-1" href="#">Product</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">Brewing Guide</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary transition-colors pb-1" href="#">YouTube</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-md">
+<button class="hidden md:flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-primary text-on-primary font-label-sm text-label-sm px-6 py-3 hover:bg-secondary transition-colors uppercase tracking-widest">
+                    Shop Now
+                </button>
+<button class="md:hidden flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main>
+<!-- Hero Section (Magazine Style) -->
+<section class="relative w-full max-w-container-max mx-auto px-gutter py-xl flex flex-col md:flex-row items-center justify-center overflow-hidden min-h-[80vh] gap-lg">
+<div class="relative z-10 w-full md:w-1/2 flex flex-col items-start text-left md:pr-12 md:-mr-24 mix-blend-difference text-white">
+<span class="font-label-sm text-label-sm uppercase tracking-widest mb-md pl-12 border-l-2 border-current">The Origin of Coffee</span>
+<h1 class="font-headline-xl text-headline-xl mb-base leading-none">커피원두는<br/>오리진 웍스가<br/><span class="italic text-secondary-fixed">원조</span> 입니다</h1>
+<p class="font-body-lg text-body-lg mt-md mb-lg max-w-md opacity-90">유튜브에서 검증된 프리미엄 원두의 깊은 맛을 경험하세요. 장인의 손길로 완성된 완벽한 밸런스.</p>
+<button class="border-2 border-current font-label-sm text-label-sm px-10 py-4 hover:bg-white hover:text-black transition-all uppercase tracking-widest mt-4">
+                    지금 구매하기
+                </button>
+</div>
+<div class="relative w-full md:w-2/3 h-[600px] md:h-[800px] z-0 mt-8 md:mt-0">
+<div class="bg-cover bg-center w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-1000" data-alt="A high-quality, top-down macro shot of freshly roasted coffee beans. The beans are deeply colored, oily, and richly textured, scattered organically across a dark, rustic wooden surface. Warm, dramatic lighting highlights the contours of the beans, creating a cozy, artisanal light-mode aesthetic. Deep browns, roasted tones, and subtle golden highlights." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDEKZyRLcA7hyq0G6hq7S4FBOnxQ8eXagmB_UuDCEyQ5waQWg-RnGaFDPwtq8LSWjV4GXhC6OlPkCmElkfrpLcj0ExFNH_gaSFTcJLhTm1qzxB1bmiYmb3uacB5-aUcl0ELA0MMsTz65hjuda4UrOeI8IpTIq3du7YZe7zGwXUMu9dksYnHp2wwWlYl12VmWkWmB0ObV5U-08qi8rl1XFjHRmOKEdsb08tziNSKStBe2BoIwmKt2uJl')"></div>
+</div>
+</section>
+<!-- Product Highlights (Asymmetrical Editorial Grid) -->
+<section class="py-24 px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-20 border-b-2 border-primary pb-6">
+<div>
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-2">Our Collection</span>
+<h2 class="font-headline-lg text-headline-lg text-primary leading-none">시그니처 라인업</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-xs text-right mt-6 md:mt-0">가장 사랑받는 오리진 웍스의 대표 원두를 만나보세요.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-24 relative">
+<!-- Product 1 (Hero Product) -->
+<div class="col-span-1 md:col-span-7 group cursor-pointer relative">
+<div class="aspect-[3/4] w-full overflow-hidden bg-surface-container mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A beautifully designed bag of 'Original Blend' coffee beans sitting on a clean, light cream marble surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCio7eFkilg7sPVtU1i_WOe2CTiN2OiYEU6tRsGoqYp8lDhNccoTIDagZ9IBfUD2zwdDZ7CEHjzpRckieUqkTqd6vF2R0kGKBIyosAQhWHoaETq-YmiZGSeVMQ7vYCzGX8kHtr5BxiLf5oxL8PwkDq9gibL4hAHBQ4z3yOauZ2dloDvn1vr0wObJgc8j6UZDin_o4qJDJRLSJjpw60TghpzZgtLDJr4Y_9P3zuK3MjzWEq2uK-DvQNe"/>
+<div class="absolute top-0 right-0 p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="w-14 h-14 bg-primary text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">01</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Original Blend</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-sm">고소한 견과류와 다크 초콜릿의 밸런스</p>
+</div>
+<span class="font-headline-md text-headline-md text-primary">₩18,000</span>
+</div>
+</div>
+<!-- Spacer & Product 2 -->
+<div class="col-span-1 md:col-span-4 md:col-start-9 md:mt-48 group cursor-pointer relative">
+<div class="aspect-square w-full overflow-hidden bg-surface-container mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A premium matte black coffee bean bag labeled 'Dark Roast' placed on a rustic wooden table." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhAT1Jr7lgo9_9_SyWRtJSDwiJRXG_JzYQNZsQF76sCBTr42BRmMVzvkJWJ1MxeiQglGOOyaQ_DtbG660NRwE1HjeHku_Nz__ylKrGjL0ucJNkcu0rlUlBwXjFwoTKModOodpBMrw4xkLTZUJW_PC0ZRqjoRVLFe_m3C1jlYM7AB4rttOzq1jVWsBQsdaympSCsDxzaZzI6MQA-LIF4eM1PTbzaNAZdlLJWjeLQUwKxok-0JyPtxgx"/>
+<div class="absolute top-0 right-0 p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+<button class="w-12 h-12 bg-primary text-white rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+</div>
+</div>
+<div>
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-1">02</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Dark Roast</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">묵직한 바디감과 진한 카카오의 풍미</p>
+<span class="font-headline-md text-headline-md text-primary block">₩19,000</span>
+</div>
+</div>
+<!-- Product 3 (Landscape) -->
+<div class="col-span-1 md:col-span-12 group cursor-pointer mt-12 flex flex-col md:flex-row items-center gap-12 border-t border-outline-variant/30 pt-16">
+<div class="w-full md:w-1/2 aspect-video overflow-hidden bg-surface-container relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A minimalist bag of 'Single Origin' Ethiopian coffee beans on a textured linen cloth." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwBIJMb5FtHNQFifytZ4KWm35qSsCRWyyV6AnV6Wdpiu-zDgjkMDlok8lRi2YrwM6x7fzugzDHvFEWdLvi0DAISBQ4KhB6UcT3K5jT0araaaSPlaZO07EYejSj382CyRwKaYBvCMCo4pWQ_QECLB-OcbXHAcpCWN4DWVar9uuDRsUD01ZVOqUYnwU6z_euhH7PfpWftDD6YbG2VNVUBscuNgLLmYRerFiPVlkoCTY2swhjIEkiPO4u"/>
+</div>
+<div class="w-full md:w-1/2 pl-0 md:pl-12">
+<span class="font-label-sm text-label-sm text-on-surface-variant block mb-2">03</span>
+<h3 class="font-headline-lg text-headline-lg text-primary mb-4">Single Origin</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8 max-w-md">화사한 꽃향기와 기분 좋은 산미를 가진 에티오피아 스페셜티 원두.</p>
+<div class="flex items-center gap-8">
+<span class="font-headline-md text-headline-md text-primary">₩22,000</span>
+<button class="border border-primary text-primary font-label-sm text-label-sm px-8 py-3 hover:bg-primary hover:text-white transition-colors uppercase tracking-widest">
+                                Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Brewing Guide (Editorial Staggered) -->
+<section class="py-32 px-gutter bg-surface-container-low relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full bg-surface-container opacity-50 skew-x-12 translate-x-1/4"></div>
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="mb-24 text-center">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-widest block mb-4">The Ritual</span>
+<h2 class="font-headline-xl text-headline-xl text-primary mb-4 italic">완벽한 한 잔을 위한<br/>브루잉 가이드</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">오리진 웍스만의 레시피로 집에서도 카페처럼</p>
+</div>
+<div class="space-y-24">
+<!-- Step 1 -->
+<div class="flex flex-col md:flex-row items-center gap-12 md:pr-48 relative">
+<div class="w-32 h-32 md:absolute md:-left-16 flex-shrink-0 bg-primary text-on-primary rounded-full flex items-center justify-center font-headline-xl text-6xl shadow-xl z-20">1</div>
+<div class="w-full md:w-1/2 bg-surface p-12 shadow-lg z-10 border-l-4 border-secondary">
+<h4 class="font-headline-lg text-headline-lg text-primary mb-4 uppercase tracking-wider">Grind</h4>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">원두 20g을 중간 굵기로 분쇄합니다. 드립 직전에 갈아 향을 보존하세요.</p>
+</div>
+<div class="hidden md:flex w-full md:w-1/2 justify-center text-primary-container/20">
+<span class="material-symbols-outlined text-[200px]" data-weight="fill">coffee_maker</span>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex flex-col md:flex-row-reverse items-center gap-12 md:pl-48 relative">
+<div class="w-32 h-32 md:absolute md:-right-16 flex-shrink-0 bg-secondary text-on-secondary rounded-full flex items-center justify-center font-headline-xl text-6xl shadow-xl z-20">2</div>
+<div class="w-full md:w-1/2 bg-surface p-12 shadow-lg z-10 border-r-4 border-primary">
+<h4 class="font-headline-lg text-headline-lg text-primary mb-4 uppercase tracking-wider">Bloom</h4>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">92도의 물 40g을 붓고 30초간 뜸을 들입니다. 원두가 부풀어 오르는 것을 확인하세요.</p>
+</div>
+<div class="hidden md:flex w-full md:w-1/2 justify-center text-secondary-container/20">
+<span class="material-symbols-outlined text-[200px]" data-weight="fill">water_drop</span>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex flex-col md:flex-row items-center gap-12 md:pr-48 relative">
+<div class="w-32 h-32 md:absolute md:-left-16 flex-shrink-0 bg-tertiary text-on-tertiary rounded-full flex items-center justify-center font-headline-xl text-6xl shadow-xl z-20">3</div>
+<div class="w-full md:w-1/2 bg-surface p-12 shadow-lg z-10 border-l-4 border-secondary">
+<h4 class="font-headline-lg text-headline-lg text-primary mb-4 uppercase tracking-wider">Pour</h4>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">나머지 물 260g을 천천히 나선형으로 붓습니다. 총 추출 시간은 2분 30초를 권장합니다.</p>
+</div>
+<div class="hidden md:flex w-full md:w-1/2 justify-center text-tertiary-container/20">
+<span class="material-symbols-outlined text-[200px]" data-weight="fill">local_cafe</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- YouTube Promotion Section (Editorial Cover Style) -->
+<section class="py-0 relative mt-16 max-w-container-max mx-auto px-gutter mb-24">
+<div class="relative w-full aspect-[21/9] md:aspect-[2.5/1] overflow-hidden group cursor-pointer bg-primary">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-1000 group-hover:scale-105 opacity-60 mix-blend-luminosity group-hover:mix-blend-normal" data-alt="A cinematic still of a barista in a stylish apron, delicately pouring hot water from a gooseneck kettle into a glass V60 dripper." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDsL_fcltT6C6QXxCLNjhtukPrLXAjSN_zZZnM7KaNoOvkQEpllfq1pgXKLy9r0Rl22WlAQO9-14KTSsxbW4qEGVYBVVMfGZaLTLMrcBPoBYeBHgVMjqrvyHwEralb9yi57-H_ENYWrqdxxWSpF6lrSJ23o8KIYxUwe4Bu6PthZj-HcBze7-3nkSm7l-q_JBf50oryO4xKX_oQUV7lPS2ayV85Mi7xjeQK9yknZRvX0Ps_-vRpgV8XP')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="absolute inset-0 flex flex-col justify-end p-8 md:p-16 text-white">
+<span class="inline-block font-label-sm text-label-sm tracking-widest mb-4 uppercase border-b border-white/30 pb-2 w-max">Origin Works TV</span>
+<h2 class="font-headline-xl text-headline-xl mb-4 leading-none">오리진 웍스<br/>유튜브 채널</h2>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+<p class="font-body-lg text-body-lg max-w-xl opacity-90">다양한 브루잉 팁과 커피 이야기를 영상으로 만나보세요. 원두의 숨겨진 이야기부터 전문가의 추출 노하우까지.</p>
+<button class="bg-white text-black font-label-sm text-label-sm px-8 py-4 hover:bg-secondary hover:text-white transition-colors flex items-center gap-3 w-max uppercase tracking-wider">
+<span class="material-symbols-outlined">play_circle</span>
+                            Watch Now
+                        </button>
+</div>
+</div>
+<!-- Play button overlay center -->
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+<div class="w-24 h-24 rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center text-white border border-white/50">
+<span class="material-symbols-outlined text-6xl" data-weight="fill">play_arrow</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary w-full py-16 border-t border-outline/20">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col gap-6">
+<span class="font-headline-lg text-headline-lg font-bold uppercase tracking-widest">Origin Works.</span>
+<p class="font-body-md text-body-md text-on-primary/70">© 2024 Origin Works. All rights reserved.</p>
+</div>
+<div class="flex flex-col md:items-end gap-8">
+<nav class="flex gap-x-8 gap-y-4 flex-wrap md:justify-end">
+<a class="font-label-sm text-label-sm text-on-primary/80 hover:text-white transition-colors uppercase tracking-wider" href="#">Contact Us</a>
+<a class="font-label-sm text-label-sm text-on-primary/80 hover:text-white transition-colors uppercase tracking-wider" href="#">Privacy Policy</a>
+<a class="font-label-sm text-label-sm text-on-primary/80 hover:text-white transition-colors uppercase tracking-wider" href="#">Terms of Service</a>
+<a class="font-label-sm text-label-sm text-on-primary/80 hover:text-white transition-colors uppercase tracking-wider" href="#">Shipping Info</a>
+</nav>
+</div>
+</div>
+</footer>
+</body></html>
